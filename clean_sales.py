@@ -134,7 +134,7 @@ for sheet_name in wb.sheetnames:
     ws = wb[sheet_name]
     ws.freeze_panes = "A2"
 
-    # make row 1 headers bold and blue
+    # make row 1 headers bold and white on a dark blue fill
     for col in range(1, ws.max_column + 1):
         col_letter = get_column_letter(col)
         ws[col_letter + "1"].font = Font(bold=True, color="FFFFFF")
