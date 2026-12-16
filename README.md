@@ -49,7 +49,7 @@ The script also prints a few quick checks when it runs: 20 rows, 12 products, no
 - `stock.xlsx`: the stock levels and reorder levels for each product
 - `cleaned_sales.xlsx`: the report the script produces
 - `make_messy_sales.py`: the script I used to create the messy sample data
--  `stocktable.py`: the script I used to build the stock table
+-  `make_stock_table.py`: the script I used to build the stock table
 
 ## How to run it
 
