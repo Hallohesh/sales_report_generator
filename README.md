@@ -70,3 +70,9 @@ If you see a time like `00:00:00` next to the dates in Excel, that's just how pa
 ## What I learned
 
 Coming from SQL, `groupby` and `merge` felt familiar, because they work like `GROUP BY` and `JOIN`. I also learned to check the numbers after every cleaning step, because a wrong number can pass through quietly and only show up in the final report.
+
+## Demo
+
+
+https://github.com/user-attachments/assets/65ce7b11-46a1-4848-816f-1123a3ada86b
+
